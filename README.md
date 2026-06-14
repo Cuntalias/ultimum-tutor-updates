@@ -1,2 +1,2 @@
-# ultimum-tutor-updates
+# selin-tutor-updates
 repo for update distribution
